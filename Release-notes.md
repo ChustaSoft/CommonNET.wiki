@@ -46,6 +46,15 @@
 
 ### 1.1.0:
 - Added Loading control
+  - Following are the available input parameters to customize the loading control:
+    - Visible (bool): Whether to show the popup
+    - Text (string): Text that will appear in the popup
+    - TextColor (string): RGB Color code for the text (example: #FFFFFF)
+    - BackgroundColor (string): RGB Color code for the backgroung of the loading popup (example: #FFFFFF)
+    - PanelOpacity (float): Value from 0.0 to 1 to indicate the opacity of the popup
+    - TopBarVisible (bool): Whether to show a loading bar on the top of the popup
+    - BottomBarVisible (bool): Whether to show a loading bar on the bottom of the popup
+
 
 ### 1.0.4:
 - Documentation addded
