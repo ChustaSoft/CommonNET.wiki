@@ -44,6 +44,9 @@
 
 ## [CommonNET.Wpf]
 
+### 1.1.0:
+- Added Loading control
+
 ### 1.0.4:
 - Documentation addded
 
