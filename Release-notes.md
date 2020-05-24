@@ -44,7 +44,14 @@
 
 ## [CommonNET.Wpf]
 
-### 1.1.0:
+### 1.2.0:
+- Removed VisibilityConverter as it is included in the base .NET Core SDK
+- Improved Loading configuration
+  - Top and Bottom positions
+  - Linear or Circular, _pending to implement, by te moment only linear is available_
+  - Brush binding instead of solid color
+
+### 1.1.1:
 - Added Loading control
   - Following are the available input parameters to customize the loading control:
     - Visible (bool): Whether to show the popup
