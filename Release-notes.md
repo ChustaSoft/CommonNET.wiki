@@ -1,5 +1,9 @@
 ## [CommonNET]
 
+### 1.3.0
+- New IKeyable interface added
+- New IAuditable interface added
+
 ### 1.2.2
 - Documentation added
 - .NET Framework support for 4.7, 4.7.1 and 4.7.2
