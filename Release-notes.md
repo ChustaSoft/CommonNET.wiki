@@ -1,5 +1,8 @@
 ## [CommonNET]
 
+### 1.3.2
+- IAuditable LastModificationDate nullable
+
 ### 1.3.1
 - New IKeyable interface added
 - New IAuditable interface added
