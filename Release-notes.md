@@ -1,5 +1,13 @@
 ## [CommonNET]
 
+### 2.0.0
+- ITrackableBuilder added extending / splittig previous IBuilder contract
+- Removed deprecated implementation of IBuilder
+- Removed deprecated IMapper contract
+- Removed deprecated whole feature realted to SelectablePropertiesBuilder
+- Enhaced maintenance being compatible from .NET Standard 2.1
+- Removed support for other targets
+
 ### 1.3.2
 - IAuditable LastModificationDate nullable
 
@@ -36,6 +44,10 @@
 
 ## [CommonNET.AspNet]
 
+### 2.0.0
+- Added compatibility with .NET5
+- Removed support for .NET Core previous than 3.1
+
 ### 1.1.0
 - .NET Core 3.x suport
 
@@ -50,6 +62,9 @@
 
 
 ## [CommonNET.Wpf]
+
+### 2.0.0
+- Added compatibility with .NET5
 
 ### 1.2.0:
 - Removed VisibilityConverter as it is included in the base .NET Core SDK
