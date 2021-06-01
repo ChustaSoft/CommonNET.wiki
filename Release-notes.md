@@ -1,11 +1,18 @@
 ## [CommonNET]
 
+### 2.0.2
+- Restored support in .NET Core 2.1
+
+### 2.0.1
+- Restored support in .NET Framework 4.7.1
+
 ### 2.0.0
 - ITrackableBuilder added extending / splittig previous IBuilder contract
 - Removed deprecated implementation of IBuilder
 - Removed deprecated IMapper contract
 - Removed deprecated whole feature realted to SelectablePropertiesBuilder
-- Enhaced maintenance being compatible from .NET Standard 2.1
+- Enhaced maintenance being compatible in .NET Standard 2.1
+- Enhaced maintenance being compatible in .NET 5.0
 - Removed support for other targets
 
 ### 1.3.2
@@ -44,6 +51,13 @@
 
 ## [CommonNET.AspNet]
 
+### 2.0.2
+- Support for Common 2.0.2
+- Restored compatibility with .Net Core 2.1
+
+### 2.0.1
+- Support for Common 2.0.1
+
 ### 2.0.0
 - Added compatibility with .NET5
 - Removed support for .NET Core previous than 3.1
@@ -63,8 +77,14 @@
 
 ## [CommonNET.Wpf]
 
+### 2.0.2
+- Support for Common 2.0.2
+
+### 2.0.1
+- Support for Common 2.0.1
+
 ### 2.0.0
-- Added compatibility with .NET5
+- Added compatibility with .NET 5.0
 
 ### 1.2.0:
 - Removed VisibilityConverter as it is included in the base .NET Core SDK
